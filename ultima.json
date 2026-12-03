@@ -1,7 +1,7 @@
 {
-  "versao": "5.8.5",
-  "instalador": "https://github.com/barretogzb/gestaodesenha-versoes/releases/download/v5.8.5/Instalar-GestaoDeSenha-5.8.5.exe",
-  "sha256": "e7af7e5e8e2639856a1de317b2cc43de2acade302dea33ddd9e31b519abbaee0",
-  "pagina": "https://github.com/barretogzb/gestaodesenha-versoes/releases/tag/v5.8.5",
-  "notas": "Os atalhos procuram o programa sozinhos e corrigem se ele mudar de lugar; Exportador Contábil com o nome inteiro."
+  "versao": "5.8.6",
+  "instalador": "https://github.com/barretogzb/gestaodesenha-versoes/releases/download/v5.8.6/Instalar-GestaoDeSenha-5.8.6.exe",
+  "sha256": "f685f1e7125acd05642f6f3e95c9f6443d184fbe8a4cd4c802113ec37f3feb62",
+  "pagina": "https://github.com/barretogzb/gestaodesenha-versoes/releases/tag/v5.8.6",
+  "notas": "O Exportador Contábil abre direto o VetorContabil.exe."
 }
