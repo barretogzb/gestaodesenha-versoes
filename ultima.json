@@ -1,7 +1,7 @@
 {
-  "versao": "5.8.3",
-  "instalador": "https://github.com/barretogzb/gestaodesenha-versoes/releases/download/v5.8.3/Instalar-GestaoDeSenha-5.8.3.exe",
-  "sha256": "082a035469ffd15e94389c8697ed4790f501a40afb2480f5301d7147d2eb9828",
-  "pagina": "https://github.com/barretogzb/gestaodesenha-versoes/releases/tag/v5.8.3",
-  "notas": "Ícone novo no Token VPN."
+  "versao": "5.8.4",
+  "instalador": "https://github.com/barretogzb/gestaodesenha-versoes/releases/download/v5.8.4/Instalar-GestaoDeSenha-5.8.4.exe",
+  "sha256": "50f720c7420f0cf45c98f6eb92804f23b1a9b36b796344e157a3a22e14ed63a8",
+  "pagina": "https://github.com/barretogzb/gestaodesenha-versoes/releases/tag/v5.8.4",
+  "notas": "Novo atalho Exportador Contábil no bloco Atalhos."
 }
