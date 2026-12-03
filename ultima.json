@@ -1,7 +1,7 @@
 {
-  "versao": "5.8.4",
-  "instalador": "https://github.com/barretogzb/gestaodesenha-versoes/releases/download/v5.8.4/Instalar-GestaoDeSenha-5.8.4.exe",
-  "sha256": "50f720c7420f0cf45c98f6eb92804f23b1a9b36b796344e157a3a22e14ed63a8",
-  "pagina": "https://github.com/barretogzb/gestaodesenha-versoes/releases/tag/v5.8.4",
-  "notas": "Novo atalho Exportador Contábil no bloco Atalhos."
+  "versao": "5.8.5",
+  "instalador": "https://github.com/barretogzb/gestaodesenha-versoes/releases/download/v5.8.5/Instalar-GestaoDeSenha-5.8.5.exe",
+  "sha256": "e7af7e5e8e2639856a1de317b2cc43de2acade302dea33ddd9e31b519abbaee0",
+  "pagina": "https://github.com/barretogzb/gestaodesenha-versoes/releases/tag/v5.8.5",
+  "notas": "Os atalhos procuram o programa sozinhos e corrigem se ele mudar de lugar; Exportador Contábil com o nome inteiro."
 }
